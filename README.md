@@ -10,7 +10,7 @@ Official code and evaluation artifact repository for the MSc Cyber Security Diss
 
 * **Author:** Sanil Giri (Banner ID: `B01850720`)
 * **Email:** `B01850720@studentmail.uws.ac.uk`
-* **Supervision:** Dr. Ahamed Tuani Ibrahim (Supervisor) & Dr. Raja Ujjan (Moderator & Programme Leader)
+* **Supervision:** Dr. Ahamed & Dr. Raja Ujjan (Moderator & Programme Leader)
 * **Academic Year:** 2026–2027
 
 ---
