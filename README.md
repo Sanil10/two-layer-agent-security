@@ -131,7 +131,7 @@ flowchart TD
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/agentic-ai-security-two-layer.git
+git clone https://github.com/Sanil10/two-layer-agent-security.git
 cd agentic-ai-security-two-layer
 
 # Create and activate a virtual environment
