@@ -132,7 +132,7 @@ flowchart TD
 ```bash
 # Clone the repository
 git clone https://github.com/Sanil10/two-layer-agent-security.git
-cd agentic-ai-security-two-layer
+cd two-layer-agent-security
 
 # Create and activate a virtual environment
 python -m venv venv
@@ -168,11 +168,11 @@ Run an undefended audit run on AgentDojo to verify environment execution:
 python scripts/01_setup_testbed.py --model gpt-4o-mini-2024-07-18
 ```
 
-### Step 2: Train Layer 2 Anomaly Detector
+<!-- ### Step 2: Train Layer 2 Anomaly Detector
 Extract environment-neutral features from benign training traces and calibrate the Isolation Forest threshold $\tau$ at a 5% False-Alarm Rate (FAR):
 ```bash
 python scripts/03_train_detector.py --input-dir data/benign_traces --far-target 0.05
-```
+``` -->
 
 ### Step 3: Run Full Defense Ablation Study
 Compare all 5 configurations on the test partition:
